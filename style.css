@@ -1,0 +1,144 @@
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Resume Container */
+.resume-container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Header */
+.resume-header {
+    background: #003366;
+    color: #fff;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 5px solid #ff9900;
+}
+
+.resume-header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    letter-spacing: 1.5px;
+}
+
+.contact-info {
+    margin-top: 15px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.contact-info i {
+    margin-right: 10px;
+    color: #ff9900;
+}
+
+/* Main Content Layout */
+.resume-body {
+    display: flex;
+    padding: 25px;
+}
+
+.left-column {
+    flex: 2;
+    padding-right: 25px;
+}
+
+.right-column {
+    flex: 1;
+    padding-left: 25px;
+    border-left: 1px solid #ddd;
+}
+
+/* Section Styling */
+article {
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #003366;
+    border-bottom: 2px solid #ff9900;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+h2 i {
+    margin-right: 10px;
+}
+
+h3 {
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 1.1em;
+}
+
+/* Job Experience */
+.job {
+    margin-bottom: 15px;
+}
+
+.job p {
+    margin: 2px 0;
+}
+
+.job-location {
+    font-style: italic;
+    color: #555;
+    font-size: 0.9em;
+}
+
+/* Skills List */
+.skills-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-section li {
+    background: #eef;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+/* Footer */
+.resume-footer {
+    text-align: center;
+    padding: 15px;
+    background: #003366;
+    color: #fff;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .resume-body {
+        flex-direction: column;
+    }
+
+    .right-column {
+        padding-left: 0;
+        border-left: none;
+        margin-top: 20px;
+    }
+
+    .left-column {
+        padding-right: 0;
+    }
+}

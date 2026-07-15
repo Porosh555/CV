@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum Vitae</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#e6e9ef;
+    padding:30px;
+}
+
+.cv{
+    max-width:1000px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:300px 1fr;
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+/* Left Side */
+
+.left{
+    background:#16324f;
+    color:white;
+    padding:35px;
+}
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:5px solid white;
+    margin-bottom:15px;
+}
+
+.profile h1{
+    font-size:28px;
+}
+
+.profile h3{
+    font-weight:400;
+    color:#d4d4d4;
+    margin-top:8px;
+}
+
+.title{
+    margin:30px 0 15px;
+    font-size:20px;
+    border-bottom:2px solid white;
+    padding-bottom:6px;
+}
+
+.contact p{
+    margin:12px 0;
+    line-height:1.6;
+}
+
+.skills{
+    margin-top:20px;
+}
+
+.skill{
+    margin-bottom:18px;
+}
+
+.skill span{
+    display:block;
+    margin-bottom:6px;
+}
+
+.bar{
+    height:8px;
+    background:#7a8da3;
+    border-radius:20px;
+}
+
+.fill{
+    height:8px;
+    background:#00d4ff;
+    border-radius:20px;
+}
+
+/* Right Side */
+
+.right{
+    padding:40px;
+}
+
+.section{
+    margin-bottom:35px;
+}
+
+.section h2{
+    color:#16324f;
+    border-bottom:3px solid #16324f;
+    padding-bottom:8px;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#555;
+    line-height:1.8;
+}
+
+.education,
+.project{
+    margin-bottom:20px;
+}
+
+.education h3,
+.project h3{
+    color:#16324f;
+}
+
+.year{
+    color:#666;
+    font-style:italic;
+    margin:5px 0;
+}
+
+ul{
+    margin-left:20px;
+}
+
+ul li{
+    margin-bottom:8px;
+}
+
+.footer{
+    text-align:center;
+    color:#777;
+    margin-top:40px;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+<!-- LEFT -->
+
+<div class="left">
+
+<div class="profile">
+
+<img src="https://via.placeholder.com/150" alt="Profile">
+
+<h1>MD Easir Arafat Porosh</h1>
+
+<h3>Computer Science Student</h3>
+
+</div>
+
+<div class="contact">
+
+<h2 class="title">Contact</h2>
+
+<p>📧 1930458@iub.edu.bd</p>
+
+<p>📱 +880 1793442287</p>
+
+<p>📍 Dhaka, Bangladesh</p>
+
+</div>
+
+<div class="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skill">
+<span>HTML</span>
+<div class="bar"><div class="fill" style="width:95%"></div></div>
+</div>
+
+<div class="skill">
+<span>CSS</span>
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+<span>JavaScript</span>
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+<span>Python</span>
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<span>C Programming</span>
+<div class="bar"><div class="fill" style="width:75%"></div></div>
+</div>
+
+</div>
+
+<div>
+
+<h2 class="title">Languages</h2>
+
+<p>• Bangla</p>
+<p>• English</p>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="right">
+
+<div class="section">
+
+<h2>Profile</h2>
+
+<p>
+A motivated Computer Science student with a strong interest in
+Web Development, Software Engineering, and Problem Solving.
+Passionate about learning new technologies and building
+creative, user-friendly web applications. Seeking opportunities
+to develop professional skills and contribute to innovative projects.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>Education</h2>
+
+<div class="education">
+
+<h3>B.Sc. in Computer Science & Engineering</h3>
+
+<p class="year">Independent University, Bangladesh (2023 - Present)</p>
+
+</div>
+
+<div class="education">
+
+<h3>Higher Secondary Certificate (HSC)</h3>
+
+<p class="year">City College, Rajshahi (2021 - 2022)</p>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>Personal Portfolio Website</h3>
+
+<p>Designed a responsive portfolio website using HTML, CSS and JavaScript.</p>
+
+</div>
+
+<div class="project">
+
+<h3>Library Management System</h3>
+
+<p>Developed a database management project for book management using SQL concepts.</p>
+
+</div>
+
+<div class="project">
+
+<h3>Student Database System</h3>
+
+<p>Created a CRUD-based student management application.</p>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Achievements</h2>
+
+<ul>
+
+<li>Completed multiple web development projects.</li>
+
+<li>Strong understanding of HTML, CSS and Python.</li>
+
+<li>Good knowledge of Database Management Systems.</li>
+
+<li>Excellent teamwork and communication skills.</li>
+
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Hobbies</h2>
+
+<ul>
+
+<li>Programming</li>
+
+<li>Reading Technology Articles</li>
+
+<li>Playing Football</li>
+
+<li>Learning New Programming Languages</li>
+
+</ul>
+
+</div>
+
+<div class="footer">
+
+© 2026 | Curriculum Vitae | MD Easir Arafat Porosh
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
